@@ -663,3 +663,15 @@ html.js .card:not(.in) .pm{opacity:0;transform:rotate(-34deg) scale(1.5)}
 /* bold highlights inside running text */
 p strong,li strong{font-weight:600;color:var(--ink)}
 .manifesto strong{font-weight:700}
+
+/* v7: Future of Jobs facts */
+.wfacts{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:860px}
+.wfact{padding:22px 24px;border-radius:20px;display:flex;align-items:baseline;gap:16px}
+.wfact b{font-size:clamp(34px,3.4vw,46px);line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--plum);flex:none}
+.wfact p{font-size:15px;line-height:22px;color:var(--ink)}
+.wsrc{grid-column:1/-1;font-size:12px;line-height:18px;color:#3b2f52}
+.wsrc a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.wsrc a:hover{color:var(--plum)}
+.wsrc a:focus-visible{outline:2px solid var(--plum);outline-offset:2px;border-radius:2px}
+@media (max-width:720px){.wfacts{grid-template-columns:1fr}.wfact{flex-direction:column;gap:8px}}
+.contact .box{max-width:860px}
