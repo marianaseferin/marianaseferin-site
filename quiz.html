@@ -161,6 +161,8 @@ h1:focus,h2:focus{outline:none}
   .ractions .btns .pill{flex:1 1 100%}
 }
 .foot{text-align:center;margin-top:28px}
+.ck a,.small a,.foot a{text-decoration:underline;text-underline-offset:3px}
+.ck a:hover,.small a:hover,.foot a:hover{color:var(--crimson)}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -234,15 +236,15 @@ h1:focus,h2:focus{outline:none}
         <span class="err" id="err-email" hidden>Please enter a valid email address.</span>
       </div>
       <div class="consent">
-        <label class="ck"><input type="checkbox" id="lead-consent" name="consent" aria-describedby="err-consent"><span>I agree to my first name, email and quiz result being stored so that my result can be sent to me.</span></label>
+        <label class="ck"><input type="checkbox" id="lead-consent" name="consent" aria-describedby="err-consent"><span>I agree to my first name, email and quiz result being stored so my result can be sent to me, as explained in my <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
         <span class="err" id="err-consent" hidden>Please tick this box to see your result.</span>
-        <label class="ck"><input type="checkbox" id="lead-news" name="insights"><span>Optional: also send me occasional insights on creativity in the AI era.</span></label>
+        <label class="ck"><input type="checkbox" id="lead-news" name="insights"><span>Optional: also send me occasional insights on creativity in the AI era through your Substack newsletter.</span></label>
       </div>
       <div class="btns">
         <button class="pill ink" type="submit" id="lead-submit">See my result</button>
         <button class="pill soft" type="button" id="lead-back">Review my answers</button>
       </div>
-      <p class="small">Your details are used only for what you tick above and are never shared. You can ask to have them deleted at any time by replying to any email from me.</p>
+      <p class="small">Your details are used only for what you tick above and are never shared. You can ask to have them deleted at any time by emailing me at <a href="mailto:marianaseferin@gmail.com">marianaseferin@gmail.com</a>.</p>
     </form>
   </section>
 
@@ -268,13 +270,13 @@ h1:focus,h2:focus{outline:none}
         <button class="pill soft" id="retake" type="button">Retake the quiz</button>
         <div class="btns">
           <a class="pill soft" href="index.html#journey">Explore the seven stages</a>
-          <a class="pill ink" href="index.html#workshops">See Wired to Create</a>
+          <a class="pill ink" href="index.html#workshops">See Human Current</a>
         </div>
       </div>
     </div>
   </section>
 
-  <p class="mono foot">The Creator&rsquo;s Journey is an original framework by Mariana Seferin.</p>
+  <p class="mono foot">The Creator&rsquo;s Journey is an original framework by Mariana Seferin. <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a></p>
 </main>
 
 <script>
@@ -333,7 +335,7 @@ var IMG_ALT={fog:'A veiled figure standing in fog and light',threshold:'A lone f
 var IMG_BASE='img/journey/';
 
 /* Google Apps Script web app URL (ends in /exec) */
-var SHEET_WEBHOOK_URL='https://script.google.com/macros/s/AKfycbyBQFxJp1syfdIF4oCDVv_dgqxN-uQAdRGAmIIjJa7oBRMSz0WN8MUePeV0PXc_MlspDA/exec';
+var SHEET_WEBHOOK_URL='https://script.google.com/macros/s/AKfycbwpcHNswrddQPUNuDeyRWWUADSHajdEr2RsVYvFbG30gscYekl13TbV3_vavvx7YD4_/exec';
 
 /* weight 2 marks the two questions that ask most directly about the present moment */
 var QUESTIONS=[
